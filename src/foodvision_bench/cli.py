@@ -81,7 +81,7 @@ def build_parser() -> argparse.ArgumentParser:
     lb = sub.add_parser("leaderboard", help="Render a leaderboard from a results file.")
     lb.add_argument(
         "--results",
-        default="benchmarks/results/2026-08.json",
+        default="benchmarks/results/2026-12.json",
         help="Path to a benchmarks/results/*.json file.",
     )
     lb.set_defaults(func=_cmd_leaderboard)

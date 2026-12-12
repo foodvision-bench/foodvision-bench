@@ -58,3 +58,5 @@ data/cache/
 
 # Claude notes and credentials (local only)
 .claude/
+*.log
+CODEX-*.md

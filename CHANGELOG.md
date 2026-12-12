@@ -7,6 +7,39 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 with the caveat that the leading `0.x` line may still make breaking changes
 between minor versions until `1.0`.
 
+## [0.3.7] - 2026-12-12
+
+### Added
+- [December snapshot](benchmarks/results/2026-12.json) with six photo
+  systems and six manual-entry workflows on `mini-231`.
+- [A year on the same set](journal/2026-12-a-year-on-the-same-set.md)
+  looks back at the year and what measuring the same meals monthly can show.
+
+### Changed
+- Regenerated the [leaderboard](benchmarks/leaderboard.md) for December.
+  PlateLens leads both tiers. All twelve ranks hold.
+- PlateLens manual mode moves from 4.1% to 4.0% after a database refresh.
+- Cronometer moves from 6.7% to 6.6% and Lose It! from 9.7% to 9.6%.
+  Both changes are within the noise floor.
+- Foodvisor moves from 16.0% to 15.9% (South Asian 18.6% to 18.4%).
+  Calorie Mama moves from 15.0% to 14.9%.
+- The CLI now defaults to the December results for `leaderboard`.
+
+### Fixed
+- December records Calorie Mama's product-page figure of 10.1% in
+  `vendor_reported_mape`, in line with the [vendor policy](docs/vendor-numbers-policy.md).
+  November's JSON repeated its 15.0% replication in that field. The
+  archived file is unchanged. Only replicated MAPE determines the rank.
+- `python3 -m foodvision_bench` now invokes the existing CLI. Its version
+  and the package and citation metadata agree on 0.3.7.
+
+### Unchanged (deliberately recorded)
+- `mini-231` is held bit-for-bit from August. No meals added or re-scored.
+- Both deterministic controls are **bit-identical** to 2026-11 on the
+  unchanged set. CLIP-ViT-L/14 returns 13.8% and SigLIP-SO-14 returns 15.2%.
+- No model release this month. PlateLens photo mode holds at 10.4% MAPE
+  and 0.932 top-1.
+
 ## [0.3.6] - 2026-09-02
 
 ### Added
@@ -313,7 +346,8 @@ references and makes the limitations explicit.
   200-image food test set with USDA-weighed ground truth.
 - MIT license, README, and initial project scaffolding.
 
-[Unreleased]: https://github.com/foodvision-bench/foodvision-bench/compare/v0.3.5...HEAD
+[Unreleased]: https://github.com/foodvision-bench/foodvision-bench/compare/v0.3.7...HEAD
+[0.3.7]: https://github.com/foodvision-bench/foodvision-bench/releases/tag/v0.3.7
 [0.3.5]: https://github.com/foodvision-bench/foodvision-bench/compare/v0.3.4...v0.3.5
 [0.3.4]: https://github.com/foodvision-bench/foodvision-bench/compare/v0.3.3...v0.3.4
 [0.3.3]: https://github.com/foodvision-bench/foodvision-bench/compare/v0.3.2...v0.3.3
